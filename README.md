@@ -45,9 +45,13 @@ The Treatment group showed better results across all measured metrics.
 - GitHub
 
 ## Project Files
-- `AB_Test_Dashboard.pdf` – A/B testing dashboard with charts and statistical results.
-- `AB_Testing_Analysis_Report.pdf` – Final analysis report.
-- `AB_Testing_Analysis_Report.docx` – Editable report.
+Project Files
+
+AB Test Aalytiс Report.odt – final A/B testing analysis report.
+
+AB_Test_Dashboard.pdf – dashboard with charts and statistical results.
+
+ab_test_results (1).csv – original dataset used for the analysis.
 
 ## Conclusion
 The new website design demonstrated a higher conversion rate and improved user engagement compared with the original design. The results support implementing the new design while continuing to monitor its performance.
